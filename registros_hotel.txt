@@ -1,0 +1,3 @@
+Gamboa Vela,Jhener Axel,42384728,De Lujo,2,EFECTIVO,342.0
+Pariona Acosta,Davis ,28347239,Confort,7,TARJETA,630.0
+Castillo Suire ,Marco Antonio,65165165,Suite Presidencial,14,EFECTIVO,5600.0

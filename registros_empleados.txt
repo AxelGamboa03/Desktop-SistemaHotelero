@@ -1,0 +1,3 @@
+1,Gamboa Gamarra,Patrick Wilder,Turno Mañana,GERENTE,08:00:00am,17:00:00pm,1,9
+2,Gamboa Vela,Jhener Axel,Turno Noche,ASISTENTE,12:00:00pm,23:00:00pm,3,11
+3,Pariona,Davis Humberto,Turno Mañana,OPERADOR,08:00:00am,20:00:00pm,4,12
